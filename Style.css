@@ -1,0 +1,161 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Navigation Bar */
+
+header {
+    background-color: #222;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+nav a:hover {
+    color: #66aaff;
+}
+
+/* Main Sections */
+
+section {
+    padding: 40px;
+    margin: 20px auto;
+    max-width: 900px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+section h2 {
+    color: #222;
+}
+
+/* Home Section */
+
+#home {
+    text-align: center;
+}
+
+.main-button {
+    display: inline-block;
+    background-color: #3578c8;
+    color: white;
+    padding: 12px 20px;
+    margin-top: 15px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.main-button:hover {
+    background-color: #245a99;
+}
+
+/* Song Recommendation Cards */
+
+#songList {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.song-card {
+    background-color: #f4f4f4;
+    padding: 20px;
+    width: 220px;
+    border-radius: 8px;
+}
+
+.song-card h3 {
+    margin-top: 0;
+    color: #3578c8;
+}
+
+.song-card a {
+    color: #3578c8;
+    text-decoration: none;
+}
+
+.song-card a:hover {
+    text-decoration: underline;
+}
+
+/* Submission Form */
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+form label {
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+form input,
+form select,
+form textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+form button {
+    margin-top: 20px;
+    padding: 12px;
+    background-color: #3578c8;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #245a99;
+}
+
+/* Footer */
+
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+
+/* Remove Song Button */
+
+.song-card button {
+    display: block;
+    margin-top: 15px;
+    padding: 8px 12px;
+    background-color: #d9534f;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.song-card button:hover {
+    background-color: #b52b27;
+}

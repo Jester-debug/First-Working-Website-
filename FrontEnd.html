@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Showroom</title>
+
+    <link rel="stylesheet" href="Style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <h1>Music Showroom</h1>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#recommendations">Discover Music</a>
+            <a href="#submit">Submit a Song</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home">
+        <h2>Discover Your Next Favorite Song</h2>
+
+        <p>
+            Welcome to Music Showroom! A place where music lovers
+            can share their favorite songs and discover music
+            recommended by others.
+        </p>
+
+        <a href="#recommendations" class="main-button">
+            Explore Recommendations
+        </a>
+    </section>
+
+    <!-- Music Recommendations Section -->
+    <section id="recommendations">
+
+        <h2>Music Recommendations</h2>
+
+        <p>Check out songs recommended by other visitors.</p>
+
+        <div id="songList">
+
+            <!-- Submitted songs will appear here -->
+
+        </div>
+
+    </section>
+
+    <!-- where they Submit Song -->
+    <section id="submit">
+
+        <h2>Recommend a Song</h2>
+
+        <p>Share a song that you think other people should hear!</p>
+
+        <form id="songForm">
+
+            <label for="songTitle">Song Title:</label>
+            <input type="text" id="songTitle" required>
+
+            <label for="artistName">Artist Name:</label>
+            <input type="text" id="artistName" required>
+
+            <label for="songGenre">Genre:</label>
+
+            <select id="songGenre" required>
+                <option value="">Select a Genre</option>
+                <option value="Pop">Pop</option>
+                <option value="Rock">Rock</option>
+                <option value="Hip-Hop">Hip-Hop</option>
+                <option value="R&B">R&B</option>
+                <option value="Jazz">Jazz</option>
+                <option value="Electronic">Electronic</option>
+                <option value="Alternative">Alternative</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <label for="songLink">Music Link:</label>
+            <input type="url" id="songLink"
+                   placeholder="https://www.youtube.com/..." required>
+
+            <label for="songDescription">Why do you recommend this song?</label>
+            <textarea id="songDescription" rows="4"></textarea>
+
+            <button type="submit">Submit Recommendation</button>
+
+        </form>
+
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Music Showroom. Share and Discover Music.(didnt check to see if name was already taken)</p>
+    </footer>
+
+    <script src="Backend.js"></script>
+
+</body>
+</html>
